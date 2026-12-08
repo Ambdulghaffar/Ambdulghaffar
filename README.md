@@ -1,5 +1,5 @@
 <!-- Header banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1128,60:0B3D91,100:00B8D9&height=230&section=header&text=Ambdulghaffar%20Ahamadi&fontSize=44&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Full-Stack%20Developer%20%C2%B7%20AI%20%26%20Cybersecurity%20Researcher&descSize=18&descAlignY=58&descColor=7DF9FF" alt="Ambdulghaffar Ahamadi" />
+<img width="100%" src="mybanner.png?type=waving&color=0:0A1128,60:0B3D91,100:00B8D9&height=230&section=header&text=Ambdulghaffar%20Ahamadi&fontSize=44&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Full-Stack%20Developer%20%C2%B7%20AI%20%26%20Cybersecurity%20Researcher&descSize=18&descAlignY=58&descColor=7DF9FF" alt="Ambdulghaffar Ahamadi" />
 
 <div align="center">
 
